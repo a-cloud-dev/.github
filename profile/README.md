@@ -5,8 +5,8 @@ a.cloud is an open-source server for your files and your team. Inside it is a **
 [**See a.cloud**](https://a-cloud-dev.github.io/a.cloud/) · [**Install it**](https://github.com/a-cloud-dev/a.cloud/blob/main/docs/install.md) · [**Build an app**](https://github.com/a-cloud-dev/sdk/blob/main/guide/README.md)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/a-cloud-dev/.github/main/profile/runtime-dark.svg">
-  <img src="https://raw.githubusercontent.com/a-cloud-dev/.github/main/profile/runtime-light.svg" alt="Your app plans a meeting in Calendar, Calendar and Mail find people in Contacts. All of them stand on the a.cloud runtime, which connects them with browsers, phones, other servers, devices and AI assistants.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/a-cloud-dev/.github/main/profile/runtime-dark.svg?v=35c46d3">
+  <img src="https://raw.githubusercontent.com/a-cloud-dev/.github/main/profile/runtime-light.svg?v=35c46d3" alt="Your app plans a meeting in Calendar, Calendar and Mail find people in Contacts. All of them stand on the a.cloud runtime, which connects them with browsers, phones, other servers, devices and AI assistants.">
 </picture>
 
 ## Apps connect with each other
