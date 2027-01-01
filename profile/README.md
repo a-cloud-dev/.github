@@ -19,6 +19,12 @@ Your own cloud for files, mail and teamwork. a.cloud is open source and runs on 
 | [PDF](https://github.com/a-cloud-dev/plugins/blob/main/plugins/pdf/README.md) | Read, comment, sign and edit PDFs |
 | [Projects](https://github.com/a-cloud-dev/plugins/blob/main/plugins/projects/README.md) | Boards, sprints and due dates |
 | [Wiki](https://github.com/a-cloud-dev/plugins/blob/main/plugins/wiki/README.md) | Pages for your team |
+| [Documents](https://github.com/a-cloud-dev/plugins/blob/main/plugins/documents/README.md) | Find scans and other documents by the words in them |
+| [Photos](https://github.com/a-cloud-dev/plugins/blob/main/plugins/photos/README.md) | Your pictures by day, place and person |
+| [Forms](https://github.com/a-cloud-dev/plugins/blob/main/plugins/forms/README.md) | Ask questions and collect the answers |
+| [Whiteboard](https://github.com/a-cloud-dev/plugins/blob/main/plugins/whiteboard/README.md) | Draw and plan together on one board |
+| [LaTeX](https://github.com/a-cloud-dev/plugins/blob/main/plugins/latex/README.md) | Write LaTeX together, with the finished page beside it |
+| [Org chart](https://github.com/a-cloud-dev/plugins/blob/main/plugins/orgchart/README.md) | Who does what, and who leads whom |
 
 An administrator installs apps from the App Store in a.cloud and sees before what each one can access. Every app runs in its own sandbox.
 
